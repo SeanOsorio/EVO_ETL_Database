@@ -1,0 +1,73 @@
+REPORTE DEL DATASET TEKKEN EVO
+==================================================
+
+Total de registros: 210
+Total de columnas: 18
+Memoria utilizada: 0.18 MB
+
+INFORMACIÓN DE COLUMNAS:
+------------------------------
+evo_year_series: object, 0 nulos (0.0%)
+game: object, 0 nulos (0.0%)
+tournament_round: object, 0 nulos (0.0%)
+format: object, 0 nulos (0.0%)
+p1: object, 0 nulos (0.0%)
+p1_score: int64, 0 nulos (0.0%)
+p1_char: object, 0 nulos (0.0%)
+p1_team: object, 83 nulos (39.5%)
+p1_country: object, 0 nulos (0.0%)
+p2: object, 0 nulos (0.0%)
+p2_score: int64, 0 nulos (0.0%)
+p2_char: object, 0 nulos (0.0%)
+p2_team: object, 74 nulos (35.2%)
+p2_country: object, 0 nulos (0.0%)
+winner: object, 0 nulos (0.0%)
+special_condition: object, 158 nulos (75.2%)
+year: int64, 0 nulos (0.0%)
+series: object, 0 nulos (0.0%)
+
+TOP 10 - GAME:
+--------------------
+  Tekken 7: 110
+  Tekken 5: 20
+  Tekken 5 DR: 20
+  Tekken 6: 20
+  Tekken Tag Tournament 2: 20
+  Tekken 8: 20
+
+TOP 10 - TOURNAMENT_ROUND:
+--------------------
+  Losers R1: 42
+  Losers R2: 42
+  Semifinals: 42
+  Losers R3: 21
+  Losers Finals: 21
+  Winners Finals: 21
+  Grand Finals: 21
+
+TOP 10 - P1_COUNTRY:
+--------------------
+  KR: 78
+  US: 65
+  JP: 41
+  PK: 15
+  PR: 2
+  UK: 2
+  PH: 2
+  TH: 2
+  FR: 1
+  SA: 1
+
+TOP 10 - P2_COUNTRY:
+--------------------
+  US: 71
+  KR: 61
+  JP: 51
+  PK: 14
+  TH: 4
+  PR: 2
+  SA: 2
+  UK: 2
+  PH: 2
+  FR: 1
+

@@ -1,0 +1,28 @@
+{
+  "years_covered": {
+    "min": 2005,
+    "max": 2024,
+    "unique_count": 17
+  },
+  "games": {
+    "Tekken 7": 110,
+    "Tekken 5": 20,
+    "Tekken 5 DR": 20,
+    "Tekken 6": 20,
+    "Tekken Tag Tournament 2": 20,
+    "Tekken 8": 20
+  },
+  "countries": {
+    "KR": 139,
+    "US": 136,
+    "JP": 92,
+    "PK": 29,
+    "TH": 6,
+    "UK": 4,
+    "PR": 4,
+    "PH": 4,
+    "SA": 3,
+    "FR": 2
+  },
+  "total_matches": 210
+}
