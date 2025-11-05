@@ -6,8 +6,8 @@ class Config:
     Configuración central del proyecto.
     Ajusta rutas si cambias la estructura.
     """
-    # Raíz del proyecto (ajústala si no coincide)
-    ROOT = Path("C:/Users/seano/OneDrive/Documentos/ProyectosPython/EVODataset").resolve()
+    # Raíz del proyecto - usa ruta relativa para compatibilidad con Docker
+    ROOT = Path(__file__).parent.parent.resolve()
 
     # Rutas de entrada/salida
     SOURCES_DIR = ROOT / "sources"
